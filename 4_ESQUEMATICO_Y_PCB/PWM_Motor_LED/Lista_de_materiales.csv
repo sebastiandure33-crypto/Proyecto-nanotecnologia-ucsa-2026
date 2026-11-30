@@ -1,0 +1,33 @@
+﻿Cant.;Referencias;Valor;Huella;Descripción
+1;C1;470µF 25V;CP_D10_P5.00;Capacitor electrolítico
+1;C2;100nF;C_Disc_P5.08;Capacitor cerámico
+1;C3;10nF;C_Disc_P5.08;Capacitor cerámico
+1;C4;10nF poliéster;C_Rect_P5.08;Capacitor de poliéster
+1;C5;22µF 25V;CP_D5.0_P2.50;Capacitor electrolítico
+2;D1, D4;1N5822;D_DO201_P15.24;Diodo Schottky 3 A
+2;D2, D3;1N4148;D_DO35_P7.62;Diodo de señal
+1;F1;T3.15A (392);Fuse_392_P5.08;Fusible
+4;H1, H2, H3, H4;M3;MountingHole_3.2mm_M3;Agujero de fijación M3
+1;J1;12 V;TB_2P_5.08;Bornera 2 vías paso 5,08
+1;J2;Motor;TB_2P_5.08;Bornera 2 vías paso 5,08
+2;L1, L2;verde;LED_D5.0mm;LED 5 mm
+2;L3, L4;amarillo;LED_D5.0mm;LED 5 mm
+1;L5;rojo;LED_D5.0mm;LED 5 mm
+1;LED1;amarillo;LED_D5.0mm;LED 5 mm (muestra el PWM)
+1;Q1;IRFZ44N;TO-220_Vertical;MOSFET canal N (TO-220)
+1;Q2;2N2222;TO-92_Inline_B2;Transistor NPN (TO-92)
+5;Q3, Q4, Q5, Q6, Q7;2N2222;TO-92_Inline;Transistor NPN (TO-92)
+2;R1, R4;1k;R_Axial_P10.16;Resistencia 1/4 W
+1;R2;100Ω;R_Axial_P10.16;Resistencia 1/4 W
+1;R3;10k;R_Axial_P10.16;Resistencia 1/4 W
+1;R5;4,7k;R_Axial_P10.16;Resistencia 1/4 W
+5;RB1, RB2, RB3, RB4, RB5;1k;R_Axial_P7.62;Resistencia 1/4 W
+5;RL1, RL2, RL3, RL4, RL5;1k;R_Axial_P7.62;Resistencia 1/4 W
+1;RT1;1,2k;R_Axial_P7.62;Resistencia 1/4 W
+1;RT2;4,7k;R_Axial_P7.62;Resistencia 1/4 W
+1;RT3;8,2k;R_Axial_P7.62;Resistencia 1/4 W
+1;RT4;10k;R_Axial_P7.62;Resistencia 1/4 W
+1;RT5;12k;R_Axial_P7.62;Resistencia 1/4 W
+1;RV1;100k lin;Pot_16mm;Potenciómetro 16 mm lineal
+1;U1;NE555;DIP-8_W7.62mm;Temporizador NE555 (con zócalo DIP-8)
+1;W1;Puente;Jumper_W1_P10.16;Puente de alambre

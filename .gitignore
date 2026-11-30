@@ -4,3 +4,7 @@ __pycache__/
 1_DISENO_3D/modelo/render/build/
 1_DISENO_3D/modelo/render/node_modules
 1_DISENO_3D/modelo/render/package-lock.json
+# esquemático y placa: archivos intermedios
+4_ESQUEMATICO_Y_PCB/fuente/proyecto/
+4_ESQUEMATICO_Y_PCB/fuente/entrega/
+*.pkl

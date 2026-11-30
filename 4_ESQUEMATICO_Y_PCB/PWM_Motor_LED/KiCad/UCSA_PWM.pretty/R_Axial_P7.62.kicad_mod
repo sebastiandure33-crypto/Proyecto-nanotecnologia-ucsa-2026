@@ -1,0 +1,80 @@
+(footprint "R_Axial_P7.62"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 0 -2.4)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp 0b28686e-6d5e-4965-976e-09f48e8afc4c))
+  (fp_text value "12k"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp ebf3ffd2-087f-444e-be70-d1843a251340))
+  (fp_line
+    (start -5.36 -1.55)
+    (end 5.36 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 58a4e310-2cdc-41ac-b351-09b4dc9cda19))
+  (fp_line
+    (start -5.36 1.55)
+    (end -5.36 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 261910e9-4c86-4606-9f8a-0711581c7d79))
+  (fp_line
+    (start 5.36 -1.55)
+    (end 5.36 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 2271224d-b175-46cb-8898-be71ed54d27e))
+  (fp_line
+    (start 5.36 1.55)
+    (end -5.36 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 72dcd2ce-6ab6-41e2-bfb0-699876928031))
+  (fp_line
+    (start -2.31 -1.25)
+    (end 2.31 -1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp a92f7075-a832-4b62-8351-956b3eeb1355))
+  (fp_line
+    (start -2.31 1.25)
+    (end -2.31 -1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp e3f7260b-8189-42bc-8066-2c22fd953666))
+  (fp_line
+    (start 2.31 -1.25)
+    (end 2.31 1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 44e0de6e-a649-4a73-9b08-006811fa8561))
+  (fp_line
+    (start 2.31 1.25)
+    (end -2.31 1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 8e201bdb-5b0a-4a4f-a267-7ea2d04e5440))
+  (pad "1" thru_hole circle
+    (at -3.81 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp e4e0c614-d742-46f8-ad57-f10e6ead569f))
+  (pad "2" thru_hole circle
+    (at 3.81 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 317d8d8b-5dc1-4e88-8e4a-78302f8e54b7)))

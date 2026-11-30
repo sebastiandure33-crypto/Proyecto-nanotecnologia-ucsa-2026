@@ -51,7 +51,30 @@ Caja impresa en 3D para la placa de 100 × 100 mm del control PWM de motor (NE55
 ├── M4_LED_v4_montaje.png             Ubicación de los componentes
 ├── LEEME_PLACA.txt                   Lista de componentes, umbrales para 9 V y alturas que usa la caja
 └── fotos/                            Placa terminada
+
+4_ESQUEMATICO_Y_PCB/
+├── PWM_Motor_LED.zip      Entrega para Moodle: proyecto para CircuitMaker + PDF + Gerber + lista de materiales
+├── PWM_Motor_LED/         El mismo contenido sin comprimir
+│   ├── KiCad/             Esquemático y placa (formato KiCad 6, se importa en CircuitMaker con File » Import)
+│   ├── PDF/               Esquemático, cobre 1:1, serigrafía 1:1 y ensamble
+│   ├── Gerber/            Gerber + taladrado
+│   ├── Imagenes/          Esquemático y vistas de la placa (PNG)
+│   ├── Lista_de_materiales.csv
+│   └── LEEME.txt          Cómo importarlo en CircuitMaker
+└── fuente/                Scripts que arman el esquemático y la placa (generar.sh)
 ```
+
+## Esquemático y placa (CircuitMaker)
+
+El manual pide el esquemático y la placa hechos en CircuitMaker 2. CircuitMaker importa proyectos de KiCad. Por eso, en [`4_ESQUEMATICO_Y_PCB`](4_ESQUEMATICO_Y_PCB) están en formato KiCad 6.
+
+- **Esquemático**: símbolos de las bibliotecas oficiales, en 4 bloques (alimentación, oscilador NE555, etapa de potencia e indicador). Tiene 48 componentes y 29 redes.
+- **Placa**: 100 × 100 mm, una capa. Las posiciones, las pistas y la serigrafía son las de la placa armada (v4), tomadas de las máscaras de tóner.
+- **Comprobaciones**: el DRC da 0 errores y 0 conexiones sin hacer. El esquemático y la placa tienen exactamente las mismas conexiones.
+
+Para importarlo: en CircuitMaker, *File » Import* y elegir `KiCad/PWM_Motor_LED.kicad_pro`. Los detalles están en [`LEEME.txt`](4_ESQUEMATICO_Y_PCB/PWM_Motor_LED/LEEME.txt).
+
+![Esquemático](4_ESQUEMATICO_Y_PCB/PWM_Motor_LED/Imagenes/esquematico.png)
 
 ## Regenerar
 

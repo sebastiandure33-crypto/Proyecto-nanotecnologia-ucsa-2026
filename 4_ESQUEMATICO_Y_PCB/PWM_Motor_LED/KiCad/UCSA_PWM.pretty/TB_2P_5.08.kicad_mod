@@ -1,0 +1,80 @@
+(footprint "TB_2P_5.08"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 0 -4.9)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp 952120f6-4620-4ffa-9b17-109eab42f5d2))
+  (fp_text value "Motor"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp 5b80f51e-b456-4f18-b611-75cebf4be396))
+  (fp_line
+    (start -4.689999 -2.15)
+    (end 4.689999 -2.15)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp c0de15a3-d66c-479a-83ff-9bdb1328a016))
+  (fp_line
+    (start -4.689999 2.15)
+    (end -4.689999 -2.15)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 8e827154-4bfa-4b4b-8503-ea96c36d4e84))
+  (fp_line
+    (start 4.689999 -2.15)
+    (end 4.689999 2.15)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 0ab5c60d-c0e4-4952-b25f-d5f68d0f8d04))
+  (fp_line
+    (start 4.689999 2.15)
+    (end -4.689999 2.15)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 8fae2086-9761-4990-8624-a4a3175798cd))
+  (fp_line
+    (start -5.1 -3.8)
+    (end 5.1 -3.8)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp c22dcef5-bd63-4e37-b326-ae71f4bf4731))
+  (fp_line
+    (start -5.1 3.8)
+    (end -5.1 -3.8)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp db3c0c83-8663-49df-a9fc-22e2af5df006))
+  (fp_line
+    (start 5.1 -3.8)
+    (end 5.1 3.8)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp ef6ba75f-cdfc-43d2-94cf-f781f475d088))
+  (fp_line
+    (start 5.1 3.8)
+    (end -5.1 3.8)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 5109a174-8aca-4411-bdd1-768a667326de))
+  (pad "1" thru_hole rect
+    (at -2.54 0)
+    (size 3.8 3.8)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp cdfb3ff6-39af-4248-a761-41c353c8c36a))
+  (pad "2" thru_hole circle
+    (at 2.54 0)
+    (size 3.8 3.8)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 3bbf5f0d-dd13-44db-9cb9-11865e4a5f94)))

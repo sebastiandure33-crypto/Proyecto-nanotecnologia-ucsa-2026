@@ -1,0 +1,92 @@
+(footprint "R_Axial_P10.16"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 0 -2.4)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp 0d841aff-e6d1-4c2d-ad48-2d5a5327dca4))
+  (fp_text value "4,7k"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp ff9b8a22-6a7a-4fbe-9c07-da1f92f4412e))
+  (fp_line
+    (start -6.63 -1.55)
+    (end 6.63 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 5bb6f1d9-0b8f-4202-9ae5-0b58e43b3e64))
+  (fp_line
+    (start -6.63 1.55)
+    (end -6.63 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp acf113b7-9a5f-454d-b282-abb54bb4d93c))
+  (fp_line
+    (start 6.63 -1.55)
+    (end 6.63 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 5effe290-bcf7-4840-aab2-bb10d928070e))
+  (fp_line
+    (start 6.63 1.55)
+    (end -6.63 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 3193a950-ae7b-4376-929d-d80c8f10e0f4))
+  (fp_line
+    (start -3.48 0)
+    (end -3.15 0)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp cb8169ea-b0cf-413e-b8f1-3b2690d8c080))
+  (fp_line
+    (start -3.15 -1.25)
+    (end 3.15 -1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 2cdb4c7b-a9f4-4f12-b90c-0f29f004ad6c))
+  (fp_line
+    (start -3.15 1.25)
+    (end -3.15 -1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 6269686b-a9d2-40d4-b0e6-aa9a75454c18))
+  (fp_line
+    (start 3.15 -1.25)
+    (end 3.15 1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 677f1bed-dc60-4281-b5fa-c38001eb42e0))
+  (fp_line
+    (start 3.15 0)
+    (end 3.48 0)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp ca390b45-b327-4aa8-a55d-0e4519bd3110))
+  (fp_line
+    (start 3.15 1.25)
+    (end -3.15 1.25)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 6b3b0abe-80c5-47a1-98a0-430878dd8e15))
+  (pad "1" thru_hole circle
+    (at -5.08 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 7d09607c-09f6-4e6b-874c-e208f208fbe1))
+  (pad "2" thru_hole circle
+    (at 5.08 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 94b31da5-ee34-446b-8249-efcd063025fd)))

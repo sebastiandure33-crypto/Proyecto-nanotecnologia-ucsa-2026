@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "UCSA_PWM")(type "KiCad")(uri "${KIPRJMOD}/UCSA_PWM.pretty")(options "")(descr "Huellas de la placa PWM v4"))
+)

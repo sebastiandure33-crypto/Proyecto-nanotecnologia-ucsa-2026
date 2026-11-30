@@ -1,0 +1,110 @@
+(footprint "Pot_16mm"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 9.8 -6)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp 85913043-2670-44b7-a930-11e3bed0c048))
+  (fp_text value "100k lin"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp 45811129-65ee-4741-ad83-e34f476eee6c))
+  (fp_line
+    (start -6.75 -1.75)
+    (end 6.75 -1.75)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 10e8c6da-cf60-49f8-954d-4f9dd1ea73c9))
+  (fp_line
+    (start -6.75 1.75)
+    (end -6.75 -1.75)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 3ba2f9f9-7eb4-465d-a3cb-a5cad8203d21))
+  (fp_line
+    (start 6.75 -1.75)
+    (end 6.75 1.75)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 9050b88a-5d11-491a-bd0e-405a33e8d388))
+  (fp_line
+    (start 6.75 1.75)
+    (end -6.75 1.75)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 4549f2b0-404f-4ce6-837f-8dc3297ae106))
+  (fp_line
+    (start -8.199999 -10.4)
+    (end 8.199999 -10.4)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp facaa0ce-75ab-415d-be00-47ed94038e5a))
+  (fp_line
+    (start -8.199999 -1.9)
+    (end -8.199999 -10.4)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp c2811565-fc2a-4e1f-86e8-ff1a1b1c9816))
+  (fp_line
+    (start -3 2)
+    (end 3 2)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp f7bc47a0-4475-4da2-a226-a01408348691))
+  (fp_line
+    (start -3 16.399999)
+    (end -3 2)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 5e082a13-28f2-49df-9298-439acf5c13c7))
+  (fp_line
+    (start 3 2)
+    (end 3 16.399999)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 7870c84d-b6a7-4612-8312-af326988decd))
+  (fp_line
+    (start 3 16.399999)
+    (end -3 16.399999)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp af0fae4b-72c8-4ed1-8116-66cd1f0e11a9))
+  (fp_line
+    (start 8.199999 -10.4)
+    (end 8.199999 -1.9)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 8e206dd9-f853-4d7f-8b90-3b9192a01a1a))
+  (fp_line
+    (start 8.199999 -1.9)
+    (end -8.199999 -1.9)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 70aca6b7-f4c8-4f6e-9610-189d2f953d0d))
+  (pad "1" thru_hole circle
+    (at -5 0)
+    (size 3 3)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp cb4244f0-90b0-490b-8b2b-1a95e549fb78))
+  (pad "2" thru_hole circle
+    (at 0 0)
+    (size 3 3)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp cd0c1ada-94c4-4606-a1eb-38fd662d8885))
+  (pad "3" thru_hole circle
+    (at 5 0)
+    (size 3 3)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp ef2eff08-c26f-48d9-b980-3939a8872629)))

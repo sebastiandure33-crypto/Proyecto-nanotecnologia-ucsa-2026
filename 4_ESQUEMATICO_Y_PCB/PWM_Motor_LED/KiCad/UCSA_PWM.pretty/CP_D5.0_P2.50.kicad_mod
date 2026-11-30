@@ -1,0 +1,76 @@
+(footprint "CP_D5.0_P2.50"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 0 -4.05)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp 1b6b9e4e-5af9-4e1c-b089-920118f88662))
+  (fp_text value "22µF 25V"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp e0d7a877-d7d1-4160-9270-fa5b56872904))
+  (fp_line
+    (start -2.4 -1.55)
+    (end 2.4 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp d5563ed9-2158-4bef-a224-a246d021fe7f))
+  (fp_line
+    (start -2.4 1.55)
+    (end -2.4 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp d75755b3-0337-48df-8fce-8d2aa10b3513))
+  (fp_line
+    (start 2.4 -1.55)
+    (end 2.4 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 461feba5-b959-46b4-bc09-48f2228111d8))
+  (fp_line
+    (start 2.4 1.55)
+    (end -2.4 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 3cb989ef-c6ff-4b35-bdd2-722585fae8dd))
+  (fp_line
+    (start -1.75 -3.35)
+    (end -0.75 -3.35)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 98e2db15-b258-4893-b61d-95e44f06bf6a))
+  (fp_line
+    (start -1.25 -3.85)
+    (end -1.25 -2.85)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 7a1a0c0f-8091-46cf-a798-7a065c64b63b))
+  (fp_circle
+    (center 0 0)
+    (end 2.75 0)
+    (width 0.12)
+    (fill none)
+    (layer "F.Fab")
+    (tstamp 9e41155e-9840-4f77-9ce8-db157ad1a7d4))
+  (pad "1" thru_hole rect
+    (at -1.25 0)
+    (size 1.8 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 2e0122d1-36ff-43e1-8fb7-ca2004cea14b))
+  (pad "2" thru_hole oval
+    (at 1.25 0)
+    (size 1.8 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (zone_connect 2)
+    (tstamp 1eabc214-fc31-482f-97c1-9535c9e7cbfe)))

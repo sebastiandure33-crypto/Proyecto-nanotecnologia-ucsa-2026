@@ -1,0 +1,62 @@
+(footprint "Jumper_W1_P10.16"
+  (version 20211014)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (fp_text reference "REF**"
+    (at 0 -2.4)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1.1 1.1)
+        (thickness 0.16)))
+    (tstamp c3fd9071-8694-45cb-b5fe-34cbdcef3807))
+  (fp_text value "Puente"
+    (at 0 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.9 0.9)
+        (thickness 0.15)))
+    (tstamp dc85d2f9-4cdd-4577-b7a7-a09ab2dba1df))
+  (fp_line
+    (start -6.63 -1.55)
+    (end 6.63 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 3398d330-adf6-4dfe-b7f1-dc0b13094289))
+  (fp_line
+    (start -6.63 1.55)
+    (end -6.63 -1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 8b72c29c-1ebb-4d27-bbce-08732e14d99d))
+  (fp_line
+    (start 6.63 -1.55)
+    (end 6.63 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp 98dd27c5-ccd5-4526-aa18-86b0ec509408))
+  (fp_line
+    (start 6.63 1.55)
+    (end -6.63 1.55)
+    (width 0.05)
+    (layer "F.CrtYd")
+    (tstamp e4b21c8b-ea4d-402e-b9c6-e630842107e7))
+  (fp_line
+    (start -3.48 0)
+    (end 3.48 0)
+    (width 0.12)
+    (layer "F.Fab")
+    (tstamp 25fc27a4-bc43-49b1-8b76-8525248fbc6d))
+  (pad "1" thru_hole circle
+    (at -5.08 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 7aecbd75-2bc2-4d89-84ac-c4330f528ca6))
+  (pad "2" thru_hole circle
+    (at 5.08 0)
+    (size 2.6 2.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 7f479836-ca86-4cfb-ad48-8cd212393093)))

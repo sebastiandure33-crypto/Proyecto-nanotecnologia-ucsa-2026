@@ -1,0 +1,47 @@
+CONTROL PWM DE MOTOR DC + INDICADOR DE VELOCIDAD DE 5 LED - ESQUEMÁTICO Y PCB
+UCSA 2026 - Proyecto de Nanotecnología y Micromecánica
+==========================================================================
+
+CONTENIDO
+  KiCad/                 Proyecto para importar en CircuitMaker 2 (formato KiCad 6)
+     PWM_Motor_LED.kicad_pro     proyecto
+     PWM_Motor_LED.kicad_sch     esquemático (A3, 48 componentes, 29 redes)
+     PWM_Motor_LED.kicad_pcb     placa de 100 x 100 mm, una capa (cobre inferior)
+     UCSA_PWM.pretty/            huellas usadas en la placa
+     fp-lib-table                tabla de bibliotecas (solo para abrirlo en KiCad)
+  PDF/
+     01_Esquematico.pdf          esquemático completo
+     02_PCB_cobre_inferior_1a1.pdf   cobre a escala 1:1
+     03_PCB_serigrafia_1a1.pdf       serigrafía del lado de componentes 1:1
+     04_PCB_ensamble.pdf             cobre + serigrafía + nombres de los componentes
+  Gerber/                Archivos de fabricación (Gerber RS-274X + taladrado Excellon)
+  Imagenes/              Esquemático y vistas de la placa en PNG
+  Lista_de_materiales.csv     Lista de componentes (se abre con Excel)
+
+CÓMO ABRIRLO EN CIRCUITMAKER 2
+  1. Abrir CircuitMaker e iniciar sesión. Crear un proyecto nuevo (New Project), por
+     ejemplo "PWM_Motor_LED".
+  2. File » Import y elegir el archivo KiCad/PWM_Motor_LED.kicad_pro (si en la lista no
+     aparece, cambiar el filtro de tipo de archivo a "KiCad" o "All files").
+     El importador agrega al proyecto el esquemático (*.SchDoc) y la placa (*.CMPcbDoc).
+     Si se prefiere, también se pueden importar por separado el .kicad_sch y el .kicad_pcb.
+  3. Abrir el esquemático y la placa para revisarlos. En la placa:
+       - Las pistas están en la capa Bottom Layer (cobre inferior).
+       - El plano de masa (GND) es un polígono en Bottom Layer: si aparece vacío o con
+         aviso, hacer Tools » Polygon Pours » Repour All.
+       - En Top Layer hay una sola pista: es el puente de alambre W1 (un cable del lado de
+         componentes).
+       - La serigrafía (Top Overlay) es la misma que se transfirió a la placa real.
+  4. Guardar y subir el proyecto (Commit / Release) para entregarlo.
+
+ABRIRLO EN KICAD
+  Abrir KiCad/PWM_Motor_LED.kicad_pro con KiCad 6 o posterior.
+  El control de reglas (DRC) da 0 errores y 0 conexiones sin hacer; el esquemático y la
+  placa tienen las mismas conexiones.
+
+DATOS DE LA PLACA
+  Placa de cobre de 100 x 100 mm con el circuito de 85 x 95 mm centrado.
+  Una capa (cobre del lado inferior), todos los agujeros de 1 mm.
+  Pistas de 1,0 mm (señal) y 2,0 mm (alimentación y motor). Plano de masa con alivios térmicos.
+  4 agujeros de fijación de 3,2 mm en las esquinas del cobre (para la caja impresa en 3D).
+  Las posiciones de los componentes y las pistas son las de la placa armada (versión 4).
