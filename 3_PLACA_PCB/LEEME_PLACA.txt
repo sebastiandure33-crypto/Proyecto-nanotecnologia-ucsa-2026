@@ -39,6 +39,6 @@ COMPONENTES
 
 ALTURAS QUE USA LA CAJA (medir en la placa real y, si cambian, ajustar caja_m4.py)
   Componente más alto (MOSFET parado) ......... 25 mm         -> H_COMP
-  Punta de los LED ............................ 10,5 mm       -> H_LED
+  Punta de los LED ............................ 9 mm          -> H_LED
   Eje del potenciómetro sobre la placa ........ 9 mm          -> POT_AX_H
-  Punta del eje: adentro del borde frontal .... 5 mm          -> POT_TIP
+  Punta del eje: adentro del borde frontal .... 3 mm          -> POT_TIP

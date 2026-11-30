@@ -8,11 +8,11 @@ CÓMO MODIFICAR Y REGENERAR LAS PIEZAS
        AGUJEROS        posición de los 4 agujeros de la placa (coordenadas de la placa,
                        origen en la esquina frontal izquierda). Hoy: las marcas de las esquinas del cobre.
        POT_X           x del eje del potenciómetro en la placa (46,7).
-       POT_TIP         cuánto queda la punta del eje adentro del borde de la placa (5 mm).
+       POT_TIP         cuánto queda la punta del eje adentro del borde de la placa (3 mm).
        POT_AX_H        altura del eje sobre la placa (9 mm).
        AGUJ_PER        agujero de la perilla (6,1). 6,0 si quedó floja, 6,2 si no entra.
        H_COMP, TOL_ALTO  componente más alto (25 mm) y luz hasta la tapa (3 mm).
-       H_LED, TUBO_LUZ   alto de la punta de los LED (10,5) y luz entre LED y guía (2,5).
+       H_LED, TUBO_LUZ   alto de la punta de los LED (9) y luz entre LED y guía (2,5).
        LEDS, LED_PWM   posición de los LED (si se cambian, las guías de luz siguen).
        J1, J2          borneras: definen dónde van las ventanas de los cables.
        D_MOTOR         diámetro del motor (37). EJE_MOTOR_D / EJE_MOTOR_PLANO: eje del motor.

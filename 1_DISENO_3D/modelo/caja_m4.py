@@ -39,17 +39,17 @@ TOL_ALTO = 3.0                   # luz entre ese componente y la tapa
 
 # Potenciómetro de 16 mm acostado, eje hacia el frente
 POT_X = 46.7                     # x del eje en la placa
-POT_TIP = 5.0                    # punta del eje: mm hacia adentro desde el borde frontal de la placa
+POT_TIP = 3.0                    # punta del eje: mm hacia adentro desde el borde frontal de la placa (foto: ~3)
 POT_AX_H = 9.0                   # altura del eje sobre la cara de la placa
 EJE_POT_D = 6.0                  # eje estriado de 6 mm (partido)
-EJE_POT_LIBRE = 12.0             # largo del eje desde la punta hasta la rosca (M7)
+EJE_POT_LIBRE = 10.0             # largo del eje desde la punta hasta la rosca M7 (foto: ~10)
 POT_ROT = 300.0                  # giro total del potenciómetro (grados)
 
 # LED (centro de cada LED en la placa) y alto de su punta sobre la placa
 LEDS = [(33.7, 85.75), (45.2, 85.75), (56.7, 85.75), (68.2, 85.75), (79.7, 85.75)]
 LED_COL = ["verde", "verde", "amarillo", "amarillo", "rojo"]
 LED_PWM = (65.55, 45.6)          # LED amarillo junto al 555 (muestra el PWM)
-H_LED = 10.5                     # altura de la punta de los LED sobre la placa (medir)
+H_LED = 9.0                      # altura de la punta de los LED sobre la placa (foto: ~9)
 TUBO_LUZ = 2.5                   # luz entre la punta del LED y el extremo del tubo
 
 # Borneras (centro entre los 2 tornillos) y MOSFET
@@ -269,9 +269,9 @@ def componentes_ghost():
     # potenciómetro: eje, rosca con tuerca y cuerpo de 17 mm
     yp = Y_PUNTA
     g["eje del potenciómetro"] = cyl_y(EJE_POT_D / 2, yp, yp + EJE_POT_LIBRE, EJE_X, EJE_Z, 48)
-    g["rosca y tuerca M7"] = cyl_y(3.5, yp + EJE_POT_LIBRE, yp + EJE_POT_LIBRE + 7, EJE_X, EJE_Z, 48) + \
-        cyl_y(6.4, yp + EJE_POT_LIBRE + 3, yp + EJE_POT_LIBRE + 5, EJE_X, EJE_Z, 6)
-    g["cuerpo del potenciómetro"] = cyl_y(8.5, yp + EJE_POT_LIBRE + 7, yp + EJE_POT_LIBRE + 16, EJE_X, EJE_Z, 48)
+    g["rosca y tuerca M7"] = cyl_y(3.5, yp + EJE_POT_LIBRE, yp + EJE_POT_LIBRE + 6.01, EJE_X, EJE_Z, 48) + \
+        cyl_y(6.4, yp + EJE_POT_LIBRE + 1, yp + EJE_POT_LIBRE + 3, EJE_X, EJE_Z, 6)
+    g["cuerpo del potenciómetro"] = cyl_y(8.5, yp + EJE_POT_LIBRE + 6, yp + EJE_POT_LIBRE + 15, EJE_X, EJE_Z, 48)
     # LED de 5 mm
     for i, (x, y) in enumerate(LEDS + [LED_PWM]):
         X, Y = P(x, y)
@@ -280,8 +280,8 @@ def componentes_ghost():
             Manifold.sphere(2.5, 32).translate((X, Y, Z_SUP + H_LED - 2.5)) + cyl(2.9, Z_SUP, Z_SUP + 1.0, X, Y, 32)
     # transistores TO-92 delante de cada LED
     for i, (x, y) in enumerate(LEDS):
-        g[f"Q{i + 3} (TO-92)"] = _comp_box(x - 2.6, x + 2.6, 76.6, 80.4, 8.0)
-    g["Q2 (TO-92)"] = _comp_box(18.5, 23.6, 61.6, 65.4, 8.0)
+        g[f"Q{i + 3} (TO-92)"] = _comp_box(x - 2.6, x + 2.6, 76.6, 80.4, 9.5)
+    g["Q2 (TO-92)"] = _comp_box(18.5, 23.6, 61.6, 65.4, 9.5)
     # MOSFET parado, aleta hacia el frente (+ zona del disipador)
     g["Q1 IRFZ44N"] = _comp_box(Q1[0] - 5.2, Q1[0] + 5.2, Q1[1] - 4.8, Q1[1] + 1.2, 22.0)
     # borneras (5,08 mm), 10 mm de alto

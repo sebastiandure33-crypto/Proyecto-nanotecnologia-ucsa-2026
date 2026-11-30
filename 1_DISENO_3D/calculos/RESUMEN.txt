@@ -5,8 +5,9 @@ DATOS DE PARTIDA (placa armada, ver 3_PLACA_PCB/fotos/)
   Placa de 100 x 100 x 1,6 con el cobre de 85 x 95 centrado. Agujeros de fijación: en las
   4 marcas de las esquinas del cobre -> (11,5; 6,5) (88,5; 6,5) (11,5; 93,5) (88,5; 93,5).
   Potenciómetro de 16 mm (100 k) acostado: eje estriado Ø6 partido, rosca M7, eje hacia el
-  frente a x = 46,7; la punta queda ~5 mm adentro del borde (debajo sigue la placa).
-  Componente más alto: 25 mm (MOSFET parado). LED de 5 mm: punta a ~10,5 mm de la placa,
+  frente a x = 46,7; la punta queda ~3 mm adentro del borde (debajo sigue la placa);
+  10 mm de eje libre hasta la rosca.
+  Componente más alto: 25 mm (MOSFET parado). LED de 5 mm: punta a ~9 mm de la placa,
   con los 2N2222 delante. Borneras: J1 (12 V) cable por la izquierda, J2 (motor) por la derecha.
 
 CAJA
@@ -15,18 +16,19 @@ CAJA
   Placa a z = 8,5–10,1 desde la base de la caja; eje de la perilla a z = 19,1.
 
 PERILLA CON PROLONGADOR
-  Como la punta del eje queda 5 mm adentro de la placa (y la placa no deja acercarlo a la
+  Como la punta del eje queda ~3 mm adentro de la placa (y la placa no deja acercarlo a la
   pared), la perilla tiene un prolongador Ø10 que entra por un agujero Ø12 del frente y
-  abraza el eje: el eje entra 8 mm (agujero de 10,5: admite la punta hasta 2,5 mm más cerca).
+  abraza el eje: el eje entra 8 mm (agujero de 10,5: admite la punta hasta 2,5 mm más cerca;
+  si la punta estuviera a 5 mm, entra 6 mm).
   Juego radial de 1 mm en el agujero del frente: tolera 0,9 mm de corrimiento de la placa en
   cualquier dirección sin rozar (verificado en 8 direcciones).
-  Entre el extremo del prolongador y la rosca M7 quedan >= 2 mm aunque la punta esté a 3 mm.
+  Entre el extremo del prolongador y la rosca M7 quedan 2 mm.
 
 GUÍAS DE LUZ
   Los LED quedan detrás de los transistores: se ven desde arriba por 6 tubos que bajan de la
   tapa (5 del indicador + el LED del PWM). Ø8,4 / Ø6,4, boca abocinada Ø7,6 para LED torcidos.
-  Terminan 2,5 mm sobre la punta del LED (z = 13 sobre la placa): no tocan resistencias ni
-  transistores (TO-92 hasta 8 mm de alto). Separación entre tubos: 3,1 mm (paso 11,5).
+  Terminan 2,5 mm sobre la punta del LED (z = 11,5 sobre la placa): no tocan resistencias ni
+  transistores (TO-92 de ~9,5 mm de alto, delante de cada LED). Separación entre tubos: 3,1 mm (paso 11,5).
 
 TORNILLOS
   Tapa: 4 x M3 x 40 desde arriba: tapa -> columna de la tapa -> placa -> columna del piso.

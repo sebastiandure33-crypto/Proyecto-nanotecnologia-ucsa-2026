@@ -150,7 +150,7 @@ def main():
     lab = [
         ("Ventana del cable de 12 V", [0, c.X0 + c.J1[1], c.Z_SUP + 3]),
         ("Prolongador sobre el eje del potenciómetro", [ex, c.Y_PUNTA + 4, ez + 5]),
-        ("Guías de luz (bajan hasta 2,5 mm de los LED)", [c.X0 + 45.2, c.X0 + 85.75, c.Z_TUBO + dz]),
+        (f"Guías de luz (bajan hasta {c.fmt(c.TUBO_LUZ)} mm de los LED)", [c.X0 + 45.2, c.X0 + 85.75, c.Z_TUBO + dz]),
         ("Columnas de la tapa (aprietan la placa)", [c.X0 + 88.5, c.X0 + 93.5, c.Z_SUP + 6 + dz]),
         ("Reborde de centrado", [c.T + 2, 60, c.Z_TAPA - 1 + dz]),
     ]
@@ -175,7 +175,7 @@ def main():
         ("Prolongador Ø10", [cx, 3, ez + c.PROL_D / 2]),
         ("Agujero Ø6,1: el eje entra 8 mm", [cx, c.Y_PUNTA + 4, ez - 3]),
         ("Agujero del frente Ø12 (1 mm de juego)", [cx, c.T / 2, ez - 6]),
-        ("Punta del eje a 5 mm del borde de la placa", [cx, c.Y_PUNTA, ez + 3]),
+        (f"Punta del eje a {c.fmt(c.POT_TIP)} mm del borde de la placa", [cx, c.Y_PUNTA, ez + 3]),
         ("Placa 100 × 100", [cx, 60, c.Z_SUP]),
         ("Perilla Ø26", [cx, -8, ez + 13]),
     ]
@@ -194,7 +194,7 @@ def main():
     lab = [
         ("Guía de luz Ø8,4 / Ø6,4", [c.X0 + 56.7 + 3.6, cy, c.Z_TUBO + 6]),
         ("Boca abocinada Ø7,6", [c.X0 + 68.2 + 3.4, cy, c.Z_TUBO + 0.5]),
-        ("LED (punta a 10,5 mm de la placa)", [c.X0 + 79.7, cy, c.Z_SUP + 9]),
+        (f"LED (punta a {c.fmt(c.H_LED)} mm de la placa)", [c.X0 + 79.7, cy, c.Z_SUP + c.H_LED - 1.5]),
         ("Ventana en la tapa (con chaflán)", [c.X0 + 33.7 + 3.2, cy, c.Z_TAPA_SUP]),
         ("Columna de la tapa + tornillo M3", [c.X0 + 88.5, c.X0 + 93.5, c.Z_SUP + 12]),
     ]

@@ -4,7 +4,7 @@ Caja impresa en 3D para la placa de 100 × 100 mm del control PWM de motor (NE55
 
 - **Caja** con columnas para la placa, ventanas para los cables de las borneras y una escala MIN–MAX grabada en el frente.
 - **Tapa** con 6 guías de luz que bajan hasta los LED. Así se ven desde arriba aunque los transistores estén delante.
-- **Perilla con prolongador.** La punta del eje del potenciómetro queda 5 mm adentro de la placa, así que la perilla llega desde afuera hasta el eje a través del frente.
+- **Perilla con prolongador.** La punta del eje del potenciómetro queda unos 3 mm adentro de la placa, así que la perilla llega desde afuera hasta el eje a través del frente.
 - **Base** para la caja y el motor, con una **abrazadera** paramétrica (diámetro del motor) y un **disco** en el eje que muestra el giro.
 - Un solo juego de 4 tornillos M3 sujeta la tapa y la placa.
 - Todo es paramétrico. El script verifica que nada choque y genera los STL, los planos y los renders.
@@ -73,9 +73,9 @@ La caja usa estas medidas de la placa armada. Si alguna es distinta, cambiar el 
 |---|---|---|
 | Agujeros de fijación (centro) | 11,5 / 88,5 mm desde la izquierda · 6,5 / 93,5 mm desde el frente | `AGUJEROS` |
 | Eje del potenciómetro | 46,7 mm desde la izquierda · 9 mm sobre la placa | `POT_X`, `POT_AX_H` |
-| Punta del eje | 5 mm adentro del borde frontal | `POT_TIP` |
+| Punta del eje | 3 mm adentro del borde frontal | `POT_TIP` |
 | Componente más alto | 25 mm | `H_COMP` |
-| Punta de los LED | 10,5 mm sobre la placa | `H_LED` |
+| Punta de los LED | 9 mm sobre la placa | `H_LED` |
 | Diámetro del motor | 37 mm | `D_MOTOR` |
 
 La [hoja 6 de los planos](2_PLANOS/hoja6_placa.png) es una plantilla 1:1 para marcar los 4 agujeros. Las cruces coinciden con las marcas de las esquinas del cobre.

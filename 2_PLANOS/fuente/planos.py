@@ -281,11 +281,11 @@ def hoja_perilla(pdf):
     v.cotah(c.T + c.GAP, c.Y_PUNTA, c.Z_SUP - 9, c.Z_PCB, c.Z_PCB, txt=num(c.POT_TIP))
     v.cotav(c.Z_SUP, ez, 44, 40, 40)
     v.nota(c.Y_PUNTA + 10, ez + 2, 6, 29.5, "eje del potenciómetro Ø6", ha="left")
-    v.nota(c.Y_PUNTA + c.EJE_POT_LIBRE + 3, ez + 6.4, 33, 31, "rosca M7 y tuerca")
-    v.nota(c.Y_PUNTA + c.EJE_POT_LIBRE + 12, ez - 8, 40, 6, "cuerpo del potenciómetro")
+    v.nota(c.Y_PUNTA + c.EJE_POT_LIBRE + 2, ez + 6.4, 33, 31, "rosca M7 y tuerca")
+    v.nota(c.Y_PUNTA + c.EJE_POT_LIBRE + 10, ez - 8, 40, 6, "cuerpo del potenciómetro")
     v.nota(c.Y_PROL1 - 2, ez - c.PROL_D / 2, 26, 1.5, f"el eje entra {num(c.ENGANCHE)} mm (hasta 10,5)")
     v.nota(1.2, ez - c.AG_PERILLA_D / 2 - 0.5, -24, 4, "agujero Ø12 en el frente")
-    v.nota(c.Y_PUNTA + 2, c.Z_SUP + 0.5, -24, -1, "la placa sigue 5 mm más allá del eje")
+    v.nota(c.Y_PUNTA + 2, c.Z_SUP + 0.5, -24, -1, f"la placa sigue {num(c.POT_TIP)} mm más allá del eje")
     textos(fr, 272, 140, "MONTAJE", [
         "1. Girar el potenciómetro todo a la",
         "   izquierda (mínimo).",
@@ -470,8 +470,8 @@ def hoja_placa(pdf):
         v.circulo(x, y, 2.5, lw=THIN, ec="#999")
         v.texto(x, y + 5, ["V", "V", "A", "A", "R"][i], fs=6, c="#888")
     v.circulo(*c.LED_PWM, 2.5, lw=THIN, ec="#999")
-    v.rect(c.POT_X - 3, c.POT_TIP, 6, 12, lw=THIN, ec="#999")
-    v.circulo(c.POT_X, c.POT_TIP + 12 + 7 + 4.5, 8.5, lw=THIN, ec="#999")
+    v.rect(c.POT_X - 3, c.POT_TIP, 6, c.EJE_POT_LIBRE, lw=THIN, ec="#999")
+    v.circulo(c.POT_X, c.POT_TIP + c.EJE_POT_LIBRE + 6 + 4.5, 8.5, lw=THIN, ec="#999")
     for (x, y), lado in ((c.J1, -1), (c.J2, 1)):
         v.rect(x - 3.9, y - 5.1, 7.8, 10.2, lw=THIN, ec="#999")
     v.cotah(0, 100, 106, 100, 100)

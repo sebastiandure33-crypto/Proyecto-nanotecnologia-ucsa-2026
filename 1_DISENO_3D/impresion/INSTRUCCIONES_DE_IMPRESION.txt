@@ -11,7 +11,7 @@ RESUMEN
 1. PIEZAS (1 de cada una, 7 en total)
   01_caja.stl                 109 x 109 x 38,1   relleno 25 % giroide
   02_tapa.stl                 109 x 109 x 30,8   relleno 25 % giroide
-  03_perilla.stl               26 x  26 x 32,5   relleno 100 %
+  03_perilla.stl               26 x  26 x 30,5   relleno 100 %
   04_base.stl                 210 x 140 x  6,2   relleno 20 % giroide
   05_abrazadera_cuna.stl       56 x  14 x 20,5   relleno 40 %
   06_abrazadera_fleje.stl      56 x  23 x 14     relleno 60 %
@@ -42,7 +42,7 @@ RESUMEN
 4. MEDIDAS CRÍTICAS (± 0,15 mm)
   Perilla:  agujero del eje Ø6,1 x 10,5 de profundidad (eje estriado de 6 mm, partido: entra a presión)
             prolongador Ø10, pasa por el agujero Ø12 del frente de la caja
-  Tapa:     guías de luz Ø8,4 / Ø6,4 (15 mm de largo) - 4 pasantes Ø3,4 (M3)
+  Tapa:     guías de luz Ø8,4 / Ø6,4 (16,5 mm de largo) - 4 pasantes Ø3,4 (M3)
             reborde 1,6 x 3 que entra en la caja con 0,3 de holgura por lado
   Caja:     4 columnas Ø8 con guía Ø2,5 (M3 autorroscante) - 4 tetones con guía Ø2,5 (tornillos desde la base)
             ventanas de cables 12 x 9
