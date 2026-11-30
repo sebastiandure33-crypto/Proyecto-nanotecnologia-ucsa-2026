@@ -1,0 +1,44 @@
+PLACA: CONTROL PWM DE MOTOR (NE555 + IRFZ44N) + INDICADOR DE VELOCIDAD DE 5 LED (v4)
+=====================================================================================
+
+ARCHIVOS
+  M4_LED_v4_hoja_unica.pdf          2 máscaras de cobre + 2 de serigrafía en una hoja A4, con marcas
+                                    de corte y las 4 cruces de los agujeros de fijación (tóner).
+  M4_LED_v4_mascara_cobre.pdf       Máscara de cobre (4 copias) - imprimir al 100 %, NO espejar.
+  M4_LED_v4_serigrafia_toner.pdf    Serigrafía del lado de componentes (ya espejada).
+  M4_LED_v4_montaje.png             Dónde va cada componente.
+  fotos/                            Placa terminada (componentes y cobre).
+
+  Placa de cobre de 100 x 100; el circuito ocupa 85 x 95 centrado (7,5 mm a los lados,
+  2,5 mm adelante y atrás). Todos los agujeros con broca de 1 mm. Los 4 agujeros de
+  fijación (Ø3,2) van en las marcas de las esquinas del cobre: ver 2_PLANOS/hoja6_placa.png.
+
+COMPONENTES
+  Control PWM (NE555, ~1,4 kHz)
+    U1      NE555 (con zócalo DIP-8)
+    Q1      IRFZ44N (MOSFET canal N, TO-220) - zona marcada para disipador
+    RV1     Potenciómetro 100 kΩ lineal, 16 mm (eje estriado 6 mm)
+    R1      1 kΩ        R2  100 Ω (compuerta)    R3  10 kΩ (mantiene Q1 apagado)    R4  1 kΩ (LED1)
+    C1      470 µF / 25 V electrolítico          C2  100 nF      C3  10 nF      C4  10 nF poliéster
+    D1      1N5822 (protección de polaridad)     D4  1N5822 (rueda libre del motor)
+    D2, D3  1N4148
+    F1      Fusible 3,15 A (392 T3.15A) o PTC 3 A
+    LED1    LED amarillo 5 mm (brillo proporcional al PWM)
+    J1, J2  Borneras de 2 vías, paso 5,08 (J1: 12 V · J2: motor)
+    W1      Puente de alambre
+  Indicador de velocidad (5 LED)
+    R5 4,7 kΩ + C5 22 µF / 25 V   filtro del PWM
+    Q2      2N2222 (seguidor de emisor)
+    Q3–Q7   2N2222
+    RT1–RT5 1,2 kΩ · 4,7 kΩ · 8,2 kΩ · 10 kΩ · 12 kΩ   (umbrales para 12 V)
+    RB1–RB5 1 kΩ       RL1–RL5 1 kΩ
+    L1–L5   LED 5 mm: verde, verde, amarillo, amarillo, rojo
+
+  Con fuente de 9 V el LED rojo casi no prende (los umbrales están pensados para 12 V).
+  Para 9 V: RT = 150 Ω · 2,2 kΩ · 4,7 kΩ · 5,6–6,2 kΩ · 6,8–7,5 kΩ.
+
+ALTURAS QUE USA LA CAJA (medir en la placa real y, si cambian, ajustar caja_m4.py)
+  Componente más alto (MOSFET parado) ......... 25 mm         -> H_COMP
+  Punta de los LED ............................ 10,5 mm       -> H_LED
+  Eje del potenciómetro sobre la placa ........ 9 mm          -> POT_AX_H
+  Punta del eje: adentro del borde frontal .... 5 mm          -> POT_TIP

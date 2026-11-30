@@ -1,0 +1,68 @@
+PEDIDO DE IMPRESIÓN 3D - Caja para placa PWM de motor + indicador de 5 LED (7 piezas)
+(versión texto del PDF INSTRUCCIONES_DE_IMPRESION.pdf - unidades en mm)
+
+RESUMEN
+  PLA (cualquier color; la perilla y el disco quedan mejor en un color que contraste)
+  Boquilla 0,4 - capa 0,20 - SIN SOPORTES - escala 100 %
+  Orientación: la que trae cada STL (ya está orientado para imprimir). No rotar.
+  Filamento: ~350 g si todo fuera macizo; con los rellenos indicados, unos 250 g (la base es casi la mitad).
+  Cama de al menos 220 x 150 mm (la base mide 210 x 140). El resto entra en 120 x 120.
+
+1. PIEZAS (1 de cada una, 7 en total)
+  01_caja.stl                 109 x 109 x 38,1   relleno 25 % giroide
+  02_tapa.stl                 109 x 109 x 30,8   relleno 25 % giroide
+  03_perilla.stl               26 x  26 x 32,5   relleno 100 %
+  04_base.stl                 210 x 140 x  6,2   relleno 20 % giroide
+  05_abrazadera_cuna.stl       56 x  14 x 20,5   relleno 40 %
+  06_abrazadera_fleje.stl      56 x  23 x 14     relleno 60 %
+  07_disco_indicador.stl       36 x  36 x  8     relleno 100 %
+  (05, 06 y 07 son para un motor de Ø37 mm; para otro motor ver "MOTOR" abajo)
+
+2. PARÁMETROS
+  Material ............ PLA
+  Boquilla ............ 0,4 mm
+  Altura de capa ...... 0,20 mm (0,16 en la perilla si se quiere más prolija). Primera capa 0,20.
+  Paredes ............. 3 (>= 1,2 mm)
+  Capas sup./inf. ..... 4 / 4
+  Soportes ............ NO. Solo hay puentes cortos (ventanas de cables 12 mm, agujero del frente Ø12).
+  Adherencia .......... Brim 5 mm en la base y en la caja (piezas grandes y planas).
+  Pata de elefante .... Compensar ~0,15 mm (tapa: la cara de arriba apoya en la cama).
+  Compensación XY ..... 0 (no agrandar ni achicar agujeros).
+  Ventilador .......... 100 % desde la capa 3.
+
+3. ORIENTACIÓN (ya aplicada)
+  01 Caja:     boca arriba (el piso sobre la cama).
+  02 Tapa:     dada vuelta: la cara de arriba (con los textos) sobre la cama; guías de luz y columnas hacia arriba.
+  03 Perilla:  el frente (con la marca) sobre la cama; el prolongador hacia arriba.
+  04 Base:     plana.
+  05 Cuna:     la base sobre la cama; el asiento del motor hacia arriba.
+  06 Fleje:    de costado (el perfil del arco sobre la cama).
+  07 Disco:    la cara grande sobre la cama; el cubo hacia arriba.
+
+4. MEDIDAS CRÍTICAS (± 0,15 mm)
+  Perilla:  agujero del eje Ø6,1 x 10,5 de profundidad (eje estriado de 6 mm, partido: entra a presión)
+            prolongador Ø10, pasa por el agujero Ø12 del frente de la caja
+  Tapa:     guías de luz Ø8,4 / Ø6,4 (15 mm de largo) - 4 pasantes Ø3,4 (M3)
+            reborde 1,6 x 3 que entra en la caja con 0,3 de holgura por lado
+  Caja:     4 columnas Ø8 con guía Ø2,5 (M3 autorroscante) - 4 tetones con guía Ø2,5 (tornillos desde la base)
+            ventanas de cables 12 x 9
+  Base:     4 pasantes Ø3,4 con alojamiento de cabeza Ø6,5 x 2,6 abajo
+            2 pasantes Ø3,4 con alojamiento hexagonal de tuerca M3 abajo (entre caras 5,9)
+  Disco:    agujero Ø6,1 con cara plana a 5,5 (eje "D" de 6 mm)
+
+5. MOTOR
+  Las piezas 05, 06 y 07 dependen del motor. En 1_DISENO_3D/variantes/ hay juegos para
+  Ø24,4 (RS-370), Ø27,7 (RS-380/385), Ø35,8 (RS-540/550), Ø37 (motorreductor) y Ø42 (RS-775).
+  Copiar la cuna, el fleje y la base de la carpeta motor_D… que corresponda.
+  Para otro diámetro: python3 1_DISENO_3D/modelo/caja_m4.py <diámetro>
+  Si el eje del motor no es de 6 mm con cara plana, cambiar EJE_MOTOR_D / EJE_MOTOR_PLANO.
+
+6. TERMINACIÓN
+  Retirar el brim. No lijar el agujero del eje de la perilla ni las guías de luz.
+  Limpiar hilos dentro de las guías de luz y de las ventanas de cables.
+
+7. CONTROL ANTES DE ENTREGAR
+  [ ] La tapa entra en la caja sin forzar (reborde).
+  [ ] Un tornillo M3 pasa libre por los 4 agujeros de la tapa.
+  [ ] Una mecha o varilla de 6 mm entra justa en el agujero de la perilla.
+  [ ] El prolongador de la perilla pasa por el agujero del frente con juego.

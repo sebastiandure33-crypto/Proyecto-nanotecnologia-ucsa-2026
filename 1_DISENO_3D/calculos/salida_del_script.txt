@@ -1,0 +1,152 @@
+=== Caja para la placa PWM + indicador (100 × 100) ===
+  caja exterior (x × y × z)                109 × 109 × 38,1 (con tapa 41,1)
+  interior                                 104 × 104 × 35,6
+  cara superior de la placa                z = 10,1 desde la base de la caja
+  luz entre componentes (25 mm) y tapa     3 mm
+  eje de la perilla                        x = 51,2 desde el borde izquierdo exterior, z = 19,1 desde abajo
+  punta del eje del potenciómetro          y = 9,5 desde la cara frontal exterior
+  prolongador                              Ø10, de y = -1 a 17,5 (largo 18,5); agujero Ø6,1 × 10,5
+  guías de luz                             Ø8,4/Ø6,4, terminan a 13 mm de la placa (2,5 sobre los LED)
+  tornillos de la tapa                     4 × M3 × 40 (punta a z = 1,1, rosca 7,4 mm en la columna)
+  tornillos caja -> base                   4 × M3 × 8 desde abajo (entran 5,6 mm en la caja)
+
+STL (variantes/):
+  caja.stl                           watertight=True  vol= 68.42 cm3  masa PLA≈ 84.8 g  medidas=[109.0, 109.0, 38.1]
+  tapa.stl                           watertight=True  vol= 40.85 cm3  masa PLA≈ 50.7 g  medidas=[109.0, 109.0, 30.8]
+  perilla.stl                        watertight=True  vol=  8.12 cm3  masa PLA≈ 10.1 g  medidas=[26.0, 26.0, 32.5]
+
+--- Motor Ø37 (eje a 21 mm sobre la base) -> variantes/motor_D37/
+  base_D37.stl                       watertight=True  vol=146.63 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  abrazadera_cuna_D37.stl            watertight=True  vol=  8.39 cm3  masa PLA≈ 10.4 g  medidas=[56.4, 14.0, 20.5]
+  abrazadera_fleje_D37.stl           watertight=True  vol=  4.20 cm3  masa PLA≈  5.2 g  medidas=[56.4, 22.7, 14.0]
+  disco_indicador_D37.stl            watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+  tornillos de la abrazadera: 2 × M3 × 30 + 2 tuercas M3 (orejas de 4 mm)
+  verificación (mm³ de choque, todo debe dar 0):
+     placa ∩ caja                                                  0.000
+     placa ∩ tapa                                                  0.000
+     tapa ∩ caja                                                   0.000
+     componentes ∩ caja/tapa (peor: eje del potenciómetro)         0.000
+     perilla ∩ caja                                                0.000
+     perilla ∩ rosca/cuerpo del potenciómetro                      0.000
+     perilla ∩ eje del potenciómetro                               0.000
+     perilla corrida 0,9 mm (placa desplazada) ∩ caja              0.000
+     tornillos M3 de la tapa ∩ componentes                         0.000
+     tornillos M3 de la tapa ∩ tapa (debe dar 0: pasantes)         0.000
+     caja ∩ base                                                   0.000
+     motor ∩ cuna/fleje/base                                       0.000
+     cuna ∩ fleje (deben quedar separados 0,5)                     0.000
+     cuna ∩ base                                                   0.000
+     disco ∩ base/cuna/fleje/motor                                 0.000
+     disco ∩ eje del motor                                         0.000
+     perilla y caja ∩ disco/motor/abrazadera                       0.000
+
+--- Motor Ø24,4 (eje a 21 mm sobre la base) -> variantes/motor_D24_4/
+  base_D24_4.stl                     watertight=True  vol=146.64 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  abrazadera_cuna_D24_4.stl          watertight=True  vol=  9.00 cm3  masa PLA≈ 11.2 g  medidas=[43.8, 14.0, 20.5]
+  abrazadera_fleje_D24_4.stl         watertight=True  vol=  3.09 cm3  masa PLA≈  3.8 g  medidas=[43.8, 16.4, 14.0]
+  disco_indicador_D24_4.stl          watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+  tornillos de la abrazadera: 2 × M3 × 30 + 2 tuercas M3 (orejas de 4 mm)
+  verificación (mm³ de choque, todo debe dar 0):
+     placa ∩ caja                                                  0.000
+     placa ∩ tapa                                                  0.000
+     tapa ∩ caja                                                   0.000
+     componentes ∩ caja/tapa (peor: eje del potenciómetro)         0.000
+     perilla ∩ caja                                                0.000
+     perilla ∩ rosca/cuerpo del potenciómetro                      0.000
+     perilla ∩ eje del potenciómetro                               0.000
+     perilla corrida 0,9 mm (placa desplazada) ∩ caja              0.000
+     tornillos M3 de la tapa ∩ componentes                         0.000
+     tornillos M3 de la tapa ∩ tapa (debe dar 0: pasantes)         0.000
+     caja ∩ base                                                   0.000
+     motor ∩ cuna/fleje/base                                       0.000
+     cuna ∩ fleje (deben quedar separados 0,5)                     0.000
+     cuna ∩ base                                                  -0.000
+     disco ∩ base/cuna/fleje/motor                                 0.000
+     disco ∩ eje del motor                                         0.000
+     perilla y caja ∩ disco/motor/abrazadera                       0.000
+
+--- Motor Ø27,7 (eje a 21 mm sobre la base) -> variantes/motor_D27_7/
+  base_D27_7.stl                     watertight=True  vol=146.63 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  abrazadera_cuna_D27_7.stl          watertight=True  vol=  9.01 cm3  masa PLA≈ 11.2 g  medidas=[47.1, 14.0, 20.5]
+  abrazadera_fleje_D27_7.stl         watertight=True  vol=  3.38 cm3  masa PLA≈  4.2 g  medidas=[47.1, 18.0, 14.0]
+  disco_indicador_D27_7.stl          watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+  tornillos de la abrazadera: 2 × M3 × 30 + 2 tuercas M3 (orejas de 4 mm)
+  verificación (mm³ de choque, todo debe dar 0):
+     placa ∩ caja                                                  0.000
+     placa ∩ tapa                                                  0.000
+     tapa ∩ caja                                                   0.000
+     componentes ∩ caja/tapa (peor: eje del potenciómetro)         0.000
+     perilla ∩ caja                                                0.000
+     perilla ∩ rosca/cuerpo del potenciómetro                      0.000
+     perilla ∩ eje del potenciómetro                               0.000
+     perilla corrida 0,9 mm (placa desplazada) ∩ caja              0.000
+     tornillos M3 de la tapa ∩ componentes                         0.000
+     tornillos M3 de la tapa ∩ tapa (debe dar 0: pasantes)         0.000
+     caja ∩ base                                                   0.000
+     motor ∩ cuna/fleje/base                                       0.000
+     cuna ∩ fleje (deben quedar separados 0,5)                     0.000
+     cuna ∩ base                                                   0.000
+     disco ∩ base/cuna/fleje/motor                                 0.000
+     disco ∩ eje del motor                                         0.000
+     perilla y caja ∩ disco/motor/abrazadera                       0.000
+
+--- Motor Ø35,8 (eje a 21 mm sobre la base) -> variantes/motor_D35_8/
+  base_D35_8.stl                     watertight=True  vol=146.62 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  abrazadera_cuna_D35_8.stl          watertight=True  vol=  8.53 cm3  masa PLA≈ 10.6 g  medidas=[55.2, 14.0, 20.5]
+  abrazadera_fleje_D35_8.stl         watertight=True  vol=  4.09 cm3  masa PLA≈  5.1 g  medidas=[55.2, 22.1, 14.0]
+  disco_indicador_D35_8.stl          watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+  tornillos de la abrazadera: 2 × M3 × 30 + 2 tuercas M3 (orejas de 4 mm)
+  verificación (mm³ de choque, todo debe dar 0):
+     placa ∩ caja                                                  0.000
+     placa ∩ tapa                                                  0.000
+     tapa ∩ caja                                                   0.000
+     componentes ∩ caja/tapa (peor: eje del potenciómetro)         0.000
+     perilla ∩ caja                                                0.000
+     perilla ∩ rosca/cuerpo del potenciómetro                      0.000
+     perilla ∩ eje del potenciómetro                               0.000
+     perilla corrida 0,9 mm (placa desplazada) ∩ caja              0.000
+     tornillos M3 de la tapa ∩ componentes                         0.000
+     tornillos M3 de la tapa ∩ tapa (debe dar 0: pasantes)         0.000
+     caja ∩ base                                                   0.000
+     motor ∩ cuna/fleje/base                                       0.000
+     cuna ∩ fleje (deben quedar separados 0,5)                     0.000
+     cuna ∩ base                                                   0.000
+     disco ∩ base/cuna/fleje/motor                                 0.000
+     disco ∩ eje del motor                                         0.000
+     perilla y caja ∩ disco/motor/abrazadera                       0.000
+
+--- Motor Ø42 (eje a 23 mm sobre la base) -> variantes/motor_D42/
+  base_D42.stl                       watertight=True  vol=146.62 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  abrazadera_cuna_D42.stl            watertight=True  vol=  9.36 cm3  masa PLA≈ 11.6 g  medidas=[61.4, 14.0, 22.5]
+  abrazadera_fleje_D42.stl           watertight=True  vol=  5.10 cm3  masa PLA≈  6.3 g  medidas=[61.4, 25.2, 14.0]
+  disco_indicador_D42.stl            watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+  tornillos de la abrazadera: 2 × M3 × 35 + 2 tuercas M3 (orejas de 7 mm)
+  verificación (mm³ de choque, todo debe dar 0):
+     placa ∩ caja                                                  0.000
+     placa ∩ tapa                                                  0.000
+     tapa ∩ caja                                                   0.000
+     componentes ∩ caja/tapa (peor: eje del potenciómetro)         0.000
+     perilla ∩ caja                                                0.000
+     perilla ∩ rosca/cuerpo del potenciómetro                      0.000
+     perilla ∩ eje del potenciómetro                               0.000
+     perilla corrida 0,9 mm (placa desplazada) ∩ caja              0.000
+     tornillos M3 de la tapa ∩ componentes                         0.000
+     tornillos M3 de la tapa ∩ tapa (debe dar 0: pasantes)         0.000
+     caja ∩ base                                                   0.000
+     motor ∩ cuna/fleje/base                                       0.000
+     cuna ∩ fleje (deben quedar separados 0,5)                     0.000
+     cuna ∩ base                                                   0.000
+     disco ∩ base/cuna/fleje/motor                                 0.000
+     disco ∩ eje del motor                                         0.000
+     perilla y caja ∩ disco/motor/abrazadera                       0.000
+
+impresion/ (motor Ø37):
+  01_caja.stl                        watertight=True  vol= 68.42 cm3  masa PLA≈ 84.8 g  medidas=[109.0, 109.0, 38.1]
+  02_tapa.stl                        watertight=True  vol= 40.85 cm3  masa PLA≈ 50.7 g  medidas=[109.0, 109.0, 30.8]
+  03_perilla.stl                     watertight=True  vol=  8.12 cm3  masa PLA≈ 10.1 g  medidas=[26.0, 26.0, 32.5]
+  04_base.stl                        watertight=True  vol=146.63 cm3  masa PLA≈181.8 g  medidas=[210.0, 140.0, 6.2]
+  05_abrazadera_cuna.stl             watertight=True  vol=  8.39 cm3  masa PLA≈ 10.4 g  medidas=[56.4, 14.0, 20.5]
+  06_abrazadera_fleje.stl            watertight=True  vol=  4.20 cm3  masa PLA≈  5.2 g  medidas=[56.4, 22.7, 14.0]
+  07_disco_indicador.stl             watertight=True  vol=  2.57 cm3  masa PLA≈  3.2 g  medidas=[36.0, 36.0, 8.0]
+
+ensamble_3D.glb -> 1_DISENO_3D/modelo/

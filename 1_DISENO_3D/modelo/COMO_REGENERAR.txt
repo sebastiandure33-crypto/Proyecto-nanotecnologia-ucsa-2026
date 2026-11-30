@@ -1,0 +1,38 @@
+CÓMO MODIFICAR Y REGENERAR LAS PIEZAS
+=====================================
+
+1. Instalar Python 3 y las librerías:
+       pip install manifold3d trimesh numpy rtree matplotlib
+
+2. Cambiar los parámetros al inicio de caja_m4.py. Los más útiles:
+       AGUJEROS        posición de los 4 agujeros de la placa (coordenadas de la placa,
+                       origen en la esquina frontal izquierda). Hoy: las marcas de las esquinas del cobre.
+       POT_X           x del eje del potenciómetro en la placa (46,7).
+       POT_TIP         cuánto queda la punta del eje adentro del borde de la placa (5 mm).
+       POT_AX_H        altura del eje sobre la placa (9 mm).
+       AGUJ_PER        agujero de la perilla (6,1). 6,0 si quedó floja, 6,2 si no entra.
+       H_COMP, TOL_ALTO  componente más alto (25 mm) y luz hasta la tapa (3 mm).
+       H_LED, TUBO_LUZ   alto de la punta de los LED (10,5) y luz entre LED y guía (2,5).
+       LEDS, LED_PWM   posición de los LED (si se cambian, las guías de luz siguen).
+       J1, J2          borneras: definen dónde van las ventanas de los cables.
+       D_MOTOR         diámetro del motor (37). EJE_MOTOR_D / EJE_MOTOR_PLANO: eje del motor.
+       MOTOR_FRENTE_Y  dónde queda la cara frontal del motor sobre la base.
+
+3. Ejecutar:
+       python3 caja_m4.py            motor D_MOTOR + abrazaderas para Ø24,4 / 27,7 / 35,8 / 37 / 42
+       python3 caja_m4.py 30         solo un motor de Ø30
+   Los STL se guardan en 1_DISENO_3D/variantes/ (y los del primer motor en impresion/ como
+   01..07). En pantalla aparece la verificación: todos los valores de choque deben dar 0.
+   La salida completa está en 1_DISENO_3D/calculos/salida_del_script.txt.
+
+4. Planos:
+       python3 2_PLANOS/fuente/planos.py      -> 2_PLANOS/Planos_Caja_PWM.pdf + hoja1..hoja6.png
+
+5. Renders (opcional; necesita Node.js):
+       cd 1_DISENO_3D/modelo/render
+       npm install three@0.160.0 playwright && npx playwright install chromium
+       python3 escenas.py && node render.mjs && python3 lamina.py
+   Las imágenes van a 1_DISENO_3D/imagenes/.
+
+6. ensamble_3D.glb (en esta carpeta) es el conjunto armado con colores: se abre arrastrándolo a
+   https://gltf-viewer.donmccurdy.com o con el Visor 3D de Windows.
