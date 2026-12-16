@@ -9,6 +9,8 @@ Caja impresa en 3D para la placa de 100 × 100 mm del control PWM de motor (NE55
 - Un solo juego de 4 tornillos M3 sujeta la tapa y la placa.
 - Todo es paramétrico. El script verifica que nada choque y genera los STL, los planos y los renders.
 
+> **Entrega final: 17/12/2026, 18:30 h.** Ver [indicadores de evaluación](5_ENTREGA/INDICADORES_DE_EVALUACION.md) y [lo que falta](5_ENTREGA/PENDIENTES.md).
+
 ![Ensamble de referencia](1_DISENO_3D/imagenes/00_lamina_ensamble.png)
 
 ## Contenido
@@ -62,6 +64,11 @@ Caja impresa en 3D para la placa de 100 × 100 mm del control PWM de motor (NE55
 │   ├── Lista_de_materiales.csv
 │   └── LEEME.txt          Cómo importarlo en CircuitMaker
 └── fuente/                Scripts que arman el esquemático y la placa (generar.sh)
+
+5_ENTREGA/
+├── INDICADORES_DE_EVALUACION.md   Rúbrica del manual (50 pts): documentación, placa y presentación
+├── PENDIENTES.md                  Qué está listo y qué falta para el 17/12/2026 18:30
+└── Manual_Proyecto_Nanotecnologia_UCSA_2026.pdf
 ```
 
 ## Esquemático y placa (CircuitMaker)
